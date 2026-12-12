@@ -15,6 +15,7 @@ class Settings(BaseSettings):
     ffmpeg_timeout_seconds: float = Field(default=15.0, gt=0.0)
     max_concurrent_inferences: int = Field(default=4, ge=1)
     torch_num_threads: int = Field(default=0, ge=0)
+    nsfw_threshold: float = Field(default=0.5, ge=0.0, le=1.0)
     log_level: str = "INFO"
 
     @property
